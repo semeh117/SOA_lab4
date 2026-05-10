@@ -1,0 +1,37 @@
+method GET: http://localhost:3000/users
+response :
+{
+    "message": "success",
+    "data": [
+        {
+            "id": 1,
+            "name": "Bob"
+        },
+        {
+            "id": 2,
+            "name": "Alice"
+        },
+        {
+            "id": 3,
+            "name": "Charlie"
+        }
+    ]
+}
+
+method POST: http://localhost:3000/users
+body : {
+  "name": "semeh",
+  "address": "sidi bouzid"
+}
+response :
+{
+    "message": "success",
+    "data": {
+        "id": 4
+    }
+}
+method DELETE: http://localhost:3000/users/4
+response :
+{
+    "message": "success"
+}
